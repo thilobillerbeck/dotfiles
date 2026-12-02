@@ -15,7 +15,7 @@
     buildMachines = [
       {
         hostName = "build1.darmstadt.ccc.de";
-        protocol = "ssh";
+        protocol = "ssh-ng";
         sshUser = "avocadoom";
         sshKey = "/home/thilo/.ssh/id_darmstadt-ccc-de";
         systems = [
@@ -32,7 +32,7 @@
       }
       {
         hostName = "build2.darmstadt.ccc.de";
-        protocol = "ssh";
+        protocol = "ssh-ng";
         sshUser = "avocadoom";
         sshKey = "/home/thilo/.ssh/id_darmstadt-ccc-de";
         systems = [
@@ -49,7 +49,7 @@
       }
       {
         hostName = "build3.darmstadt.ccc.de";
-        protocol = "ssh";
+        protocol = "ssh-ng";
         sshUser = "avocadoom";
         sshKey = "/home/thilo/.ssh/id_darmstadt-ccc-de";
         systems = [
@@ -66,7 +66,7 @@
       }
       {
         hostName = "build4.darmstadt.ccc.de";
-        protocol = "ssh";
+        protocol = "ssh-ng";
         sshUser = "avocadoom";
         sshKey = "/home/thilo/.ssh/id_darmstadt-ccc-de";
         systems = [
