@@ -1,7 +1,7 @@
 { config, ... }:
 
 {
-  programs.floorp = {
+  programs.firefox = {
     enable = config.machine.isGraphical && !config.machine.isGeneric;
     languagePacks = [
       "en-US"

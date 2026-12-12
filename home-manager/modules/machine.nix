@@ -28,7 +28,7 @@ with lib;
     ./../programs/yt-dlp.nix
     ./../programs/zsh.nix
     ./../programs/go.nix
-    ./../programs/floorp.nix
+    ./../programs/firefox.nix
     ./../programs/mpv.nix
     ./../programs/ssh.nix
     ./../programs/vscode.nix
